@@ -10,11 +10,26 @@
   border-bottom: 1px solid var(--border);
 }
 
-/* Display the application name and tagline vertically. */
+/* Arrange the application logo and branding horizontally. */
 .brand {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  gap: 12px;
   line-height: 1.3;
+}
+
+/* Maintain the logo's proportions at different screen sizes. */
+.brand-logo {
+  width: 72px;
+  height: 60px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* Display the application name and tagline vertically. */
+.brand-text {
+  display: flex;
+  flex-direction: column;
 }
 
 .brand-name {
@@ -79,5 +94,10 @@ nav a.active {
   nav a {
     padding: 8px 12px;
     font-size: 0.85rem;
+  }
+
+  .brand-logo {
+    width: 60px;
+    height: 50px;
   }
 }

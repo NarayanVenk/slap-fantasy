@@ -1,6 +1,10 @@
-# SLAP Fantasy
+<p align="center">
+  <img src="slap-fantasy/public/logo.png" alt="SLAP Fantasy Logo" width="220">
+</p>
 
-**Beyond the Standings.**
+<h1 align="center">SLAP Fantasy</h1>
+
+<p align="center"><strong>Beyond the Standings.</strong></p>
 
 SLAP Fantasy is a fantasy football analytics platform powered by the Sleeper API. It helps fantasy football managers evaluate their teams beyond traditional win-loss records through advanced statistics, interactive visualizations, and detailed performance analysis.
 
