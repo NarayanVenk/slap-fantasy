@@ -6,6 +6,12 @@
 
 <p align="center"><strong>Beyond the Standings.</strong></p>
 
+<p align="center">
+  <a href="https://slap-fantasy.vercel.app">
+    <strong>Explore the Live Application</strong>
+  </a>
+</p>
+
 SLAP Fantasy is a fantasy football analytics platform powered by the Sleeper API. It helps fantasy football managers evaluate their teams beyond traditional win-loss records through advanced statistics, interactive visualizations, and detailed performance analysis.
 
 A team's record doesn't always tell the full story. SLAP Fantasy provides deeper insights into scoring performance, schedule difficulty, and matchup luck to help managers better understand how their teams are actually performing.
